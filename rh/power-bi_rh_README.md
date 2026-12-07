@@ -2,9 +2,8 @@
 
 Painel descritivo de acompanhamento de recursos humanos de uma empresa fictícia com 20 funcionários. A base de dados é **fictícia**.
 
-> Contexto: "Yto" (ytonihon.com.br)
+> Contexto: Projeto desenvolvido durante o curso da Yto Nihon, com base de dados fornecida no curso.
 
-![Painel de RH](img/rh-painel.png)
 
 ## Objetivo
 
