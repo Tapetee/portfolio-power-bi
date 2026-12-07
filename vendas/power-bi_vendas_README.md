@@ -2,9 +2,8 @@
 
 Painel de acompanhamento de vendas com metas anuais, comparativo entre anos, cancelamentos e formas de pagamento. A base de dados é **fictícia**.
 
-> Contexto: "Yto" (ytonihon.com.br)
+> Contexto: Projeto desenvolvido durante o curso da Yto Nihon, com base de dados fornecida no curso.
 
-![Painel de vendas](img/vendas-painel.png)
 
 ## Objetivo
 
