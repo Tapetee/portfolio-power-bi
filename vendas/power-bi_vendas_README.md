@@ -2,8 +2,11 @@
 
 Painel de acompanhamento de vendas com metas anuais, comparativo entre anos, cancelamentos e formas de pagamento. A base de dados é **fictícia**.
 
-> Contexto: Projeto desenvolvido durante o curso da Yto Nihon, com base de dados fornecida no curso.
+> **Contexto:** Projeto desenvolvido a partir de material da Yto Nihon (ytonihon.com.br) https://www.udemy.com/course/powerbi-sqlserver
 
+<p align="center">
+  <img src="img/vendas-painel.png" alt="Painel de vendas" width="800">
+</p>
 
 ## Objetivo
 
