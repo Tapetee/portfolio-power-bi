@@ -2,8 +2,11 @@
 
 Painel descritivo de acompanhamento de recursos humanos de uma empresa fictícia com 20 funcionários. A base de dados é **fictícia**.
 
-> Contexto: Projeto desenvolvido durante o curso da Yto Nihon, com base de dados fornecida no curso.
+> **Contexto:** Projeto desenvolvido a partir de material da Yto Nihon (ytonihon.com.br). https://www.udemy.com/course/powerbi-sqlserver
 
+<p align="center">
+  <img src="img/rh-painel.png" alt="Painel de RH" width="800">
+</p>
 
 ## Objetivo
 
@@ -17,7 +20,7 @@ Acompanhar despesas com pessoal, faltas e o perfil dos funcionários por filial,
 - Salários por departamento: Gerência R$ 51.000, Comercial R$ 27.000, Atendimento R$ 17.100, Financeiro R$ 9.188, Estoque R$ 8.000 e Estagiária R$ 1.500
 - Quantidade de faltas por filial: RJ 22, SP 17 e MG 0
 - Salário por funcionário
-- Despesas por funcionário, separando "caro" e "comum", onde "caro" representa os funcionários que ocupam cargos mais altos e, consequentemente, salários maiores e "comum" os funcionários de cargos mais baixos com salários menores
+- Despesas por funcionário, separando "funcionário caro" e "funcionário comum"
 
 ## Filtros
 
