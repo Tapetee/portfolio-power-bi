@@ -2,10 +2,7 @@
 
 Painel gerencial de uma locadora fictícia, com controle de clientes, faturamento, quilometragem e previsão. A base de dados é **fictícia**.
 
-> Contexto: "Yto" (ytonihon.com.br)
-
-![Página principal](img/locadora-dashboard.png)
-![Página Clientes](img/locadora-clientes.png)
+> Contexto: Projeto desenvolvido durante o curso da Yto Nihon, com base de dados fornecida no curso.
 
 ## Objetivo
 
