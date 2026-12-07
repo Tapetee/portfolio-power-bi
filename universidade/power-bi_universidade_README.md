@@ -2,7 +2,15 @@
 
 Painel de acompanhamento de uma universidade fictícia com matrículas, perfil dos alunos, inadimplência e desempenho por curso. A base de dados é **fictícia**.
 
-> Contexto: Projeto desenvolvido durante o curso da Yto Nihon, com base de dados fornecida no curso.
+> **Contexto:** Projeto desenvolvido a partir de material da Yto Nihon (ytonihon.com.br). https://www.udemy.com/course/powerbi-sqlserver
+
+<p align="center">
+  <img src="img/universidade-campus.png" alt="Página Campus" width="800">
+</p>
+
+<p align="center">
+  <img src="img/universidade-financeiro.png" alt="Página Financeiro" width="800">
+</p>
 
 ## Objetivo
 
