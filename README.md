@@ -19,4 +19,4 @@ Baixe o arquivo `.pbix` da pasta do projeto e abra no Power BI Desktop (gratuito
 
 ## Autor
 
-Henrique Ferreli · [LinkedIn](https://www.linkedin.com/in/henriqueferreli-data)
+Henrique Ferreli · [LinkedIn](https://www.linkedin.com/in/henrique-ferreli-data)
