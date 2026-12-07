@@ -2,10 +2,7 @@
 
 Painel de acompanhamento de uma universidade fictícia com matrículas, perfil dos alunos, inadimplência e desempenho por curso. A base de dados é **fictícia**.
 
-> Contexto: "Yto" (ytonihon.com.br)
-
-![Página Campus](img/universidade-campus.png)
-![Página Financeiro](img/universidade-financeiro.png)
+> Contexto: Projeto desenvolvido durante o curso da Yto Nihon, com base de dados fornecida no curso.
 
 ## Objetivo
 
